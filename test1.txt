@@ -1,0 +1,1 @@
+Esta e uma unica linha bastante comprida, sem quebras de linha ate ao fim, para testar o get_next_line com um BUFFER_SIZE pequeno como 1 ou 3 e forcar muitas leituras seguidas ate encontrar o fim do ficheiro e nao haver nenhum newline.

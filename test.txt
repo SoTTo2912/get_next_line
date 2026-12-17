@@ -1,0 +1,6 @@
+Primeira linha
+Segunda linha um bocadinho mais comprida para passar o BUFFER_SIZE pequeno
+Terceira
+
+Quinta linha depois de uma linha vazia
+Ultima linha com newline
