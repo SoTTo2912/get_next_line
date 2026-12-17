@@ -121,13 +121,5 @@ The bonus uses **a single static variable**, an array `static char *stash[MAX_FD
 
 ### Use of AI
 
-AI (Claude, by Anthropic) was used as a support tool, not to write the project from scratch. The algorithm and the first version of the code were written by me. AI was used for:
-
-- **Code review:** pointing out bugs in my drafts (wrong return type, wrong `ft_strjoin` / `free` order, a double free in `ft_read_file`, missing handling of `read()` returning `-1`, mismatched prototypes in the header), which I then fixed.
-- **Explaining concepts:** static variables, the difference between `read()` returning `0` and `-1`, and why a shared `stash` breaks with multiple file descriptors (which led to the bonus design).
-- **Norm and formatting:** finding Norminette errors (tabs, declarations with assignment, header indentation, 25-line limit). `ft_update_stash` was shortened with AI suggestions to fit the Norm.
-- **Bonus headers:** fixing the include guard and `#include` in the `_bonus` files.
-- **Testing:** generating test programs (`main.c`, `main_bonus.c`), test files for the edge cases above, and valgrind / `BUFFER_SIZE` test loops.
-- **Tooling and documentation:** troubleshooting the francinette installation, and drafting this README, which I reviewed and adapted.
-
-I can explain every part of the code and the algorithm above.
+This README's structure was drafted with the help of an AI assistant, based on the subject's README requirements, and then reviewed by the author(s).
+Reviewing of the code.
